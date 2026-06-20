@@ -1,25 +1,33 @@
 # Smart Budget Manager
 
-A Java expense tracking application that allows users to 
-manage their monthly budget and expenses.
+A Java console application for personal expense tracking and budget management.
 
 ## Features
-- Add expenses by category
-- View all expenses
-- Set monthly budget
-- Track remaining budget
-- Data persists between sessions
+- **Add Expenses** - Track spending by category
+- **View Expenses** - See all recorded transactions
+- **Budget Management** - Set and monitor monthly budgets
+- **Data Persistence** - Expenses saved to file between sessions
+- **Category Support** - Organize expenses by custom categories
 
-## Technologies Used
+## Technologies
 - Java
-- File I/O for data persistence
+- File I/O (data persistence)
 
 ## How to Run
-1. Clone the repository
-2. Open in IntelliJ
-3. Run Main.java
+```bash
+javac src/*.java
+java -cp src Main
+```
 
-## Future Improvements
-- Spring Boot REST API integration
-- MySQL database
-- Frontend UI
+## Project Structure
+- `Main.java` - Console interface and menu system
+- `ExpenseManager.java` - Core business logic
+- `Expense.java` - Expense model
+- `Budget.java` - Budget tracking
+- `Category.java` - Expense categories
+- `FileManager.java` - File I/O operations
+
+## Future Enhancements
+- Spring Boot REST API
+- MySQL database backend
+- Web/mobile frontend
