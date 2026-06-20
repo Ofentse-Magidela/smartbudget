@@ -1,0 +1,40 @@
+Today is the 6th of January and am going to start with my
+SmartExpense_BudgetManagers For Students
+
+Am Planning to Finish This Project In 5 Days Meaning by the 11th Jan
+
+---(Day-1) 6th Jan 02:00 am---
+- Am going to start today by creating a main method and a menu for the program
+- And doing basic loops to let the user choose an option and some error handling
+- After coding I also added a loading timer animation before displaying the menu
+
+---(Same Day) 6th Jan 10:00 am---
+- Am going to start by creating an enum class for Category constants and try to
+  integrate them with the main method using switches and also use error handling
+- Currently I don't have internet to learn custom exceptions but I'll make a Plan
+- Am done with the enum class(10:10)
+- I decided to create the other classes I need for the project
+    - The savable interface
+    - The expense Manager
+    - File manager
+- Now am using File I/O in the file manger class after am done i will implement it to the
+  main method's UI
+
+- I have ran into some error instead of having the expenses on memory and saving them to an
+  expenses txt file. The expense text gets overwritten everytime with new data. So to prevent that I'll
+  have to create an expenses class that takes user input to the ExpenseManager class in a collection
+  of expense objects which will contain the ID, expense name, category, amount
+  and the date. Will try to finish it by tonight
+
+---(Day-2) 7th Jan 06:06 pm---
+- Was not able to fix the error mind you i have no access to the internet but i slept on it
+  I will fix this bug error that am facing so that i can move on to the next feature
+- I want to read the file line by line it's good but when it reaches '|' to take that part
+  and covert it to the correct data type and store it in the correct variable that's where the
+  problem start i don't know how
+
+- Was able to solve it using the String.split method
+- Didn't have much time to code today
+  but i manged to covert the variables and use it to create a new expenses object
+- Tomorrow i will add the object to the ExpenseManger class and go from there
+

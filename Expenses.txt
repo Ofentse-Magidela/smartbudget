@@ -1,0 +1,2 @@
+1|food|FOOD|39818.0
+3|house|OTHER|2556.0
